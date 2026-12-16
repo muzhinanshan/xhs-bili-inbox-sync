@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>04 登录</title>
+    <link rel="stylesheet" href="base.css" />
+    <style>
+      .steps {
+        margin-top: 46px;
+        background: #fffdf8;
+        border: 3px solid var(--ink);
+        border-radius: 26px;
+        padding: 30px 34px;
+        box-shadow: 9px 9px 0 rgba(23, 19, 15, 0.13);
+      }
+      .step {
+        display: flex;
+        gap: 24px;
+        align-items: flex-start;
+        padding: 20px 0;
+        border-bottom: 2px dashed #e6dcc9;
+      }
+      .step:last-child {
+        border-bottom: none;
+        padding-bottom: 4px;
+      }
+      .step .num {
+        width: 56px;
+        height: 56px;
+        font-size: 26px;
+        background: var(--red);
+      }
+      .step .t {
+        font-size: 36px;
+        font-weight: 800;
+        line-height: 1.35;
+      }
+      .step .d {
+        margin-top: 8px;
+        font-size: 27px;
+        color: var(--muted);
+        line-height: 1.45;
+      }
+      .duo {
+        display: flex;
+        gap: 24px;
+        margin-top: 34px;
+      }
+      .duo > div {
+        flex: 1;
+        border-radius: 22px;
+        padding: 26px 28px;
+        border: 3px solid var(--ink);
+        background: #fffdf8;
+      }
+      .duo .k {
+        font-size: 25px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        color: var(--muted);
+      }
+      .duo .v {
+        margin-top: 10px;
+        font-size: 32px;
+        font-weight: 800;
+      }
+      .note {
+        margin-top: 30px;
+        font-size: 27px;
+        line-height: 1.6;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="top">
+        <div class="kicker">上手</div>
+        <div class="page">04 / 08</div>
+      </div>
+
+      <h2>登录<br />扫一下就<span class="hl">行</span></h2>
+      <p class="lead">小红书走扫码，B 站粘一次 Cookie，之后不用反复折腾。</p>
+
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <div>
+            <div class="t">打开插件设置</div>
+            <div class="d">Obsidian → 设置 → 第三方插件 → 小红书 · B站 同步助手</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <div>
+            <div class="t">点「生成二维码」</div>
+            <div class="d">二维码 3 分钟内有效，过期点「刷新二维码」重来</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <div>
+            <div class="t">手机小红书 App 扫码确认</div>
+            <div class="d">状态会依次走：待扫码 → 已扫码 → 登录成功：你的昵称</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="duo">
+        <div>
+          <div class="k">小红书</div>
+          <div class="v">扫码登录 / 也可粘 Cookie</div>
+        </div>
+        <div>
+          <div class="k">B 站</div>
+          <div class="v">粘贴 SESSDATA</div>
+        </div>
+      </div>
+
+      <p class="note">
+        确认后 Cookie 自动写进设置，扫码失败还能手动粘贴兜底；「检测登录」一键核对两个平台现在登录的是谁。
+      </p>
+
+      <div class="foot">
+        <div><b>登录态只存在本机插件数据</b>，不上传任何服务器</div>
+        <div>04</div>
+      </div>
+    </div>
+  </body>
+</html>

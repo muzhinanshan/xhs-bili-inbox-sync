@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>06 落库结果</title>
+    <link rel="stylesheet" href="base.css" />
+    <style>
+      .cols {
+        display: flex;
+        gap: 24px;
+        margin-top: 40px;
+      }
+      .cols > div {
+        flex: 1;
+        min-width: 0;
+      }
+      .cap {
+        font-size: 25px;
+        font-weight: 800;
+        color: var(--muted);
+        letter-spacing: 0.08em;
+        margin-bottom: 14px;
+      }
+      .code {
+        font-size: 24px;
+        line-height: 1.58;
+        padding: 26px 28px;
+        border-radius: 20px;
+      }
+      .facts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 34px;
+      }
+      .facts .chip {
+        font-size: 25px;
+        padding: 11px 20px;
+      }
+      .body-note {
+        margin-top: 26px;
+        font-size: 27px;
+        line-height: 1.6;
+        color: var(--muted);
+      }
+      .body-note b {
+        color: var(--ink);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="top">
+        <div class="kicker">落库结果</div>
+        <div class="page">06 / 08</div>
+      </div>
+
+      <h2>同步完<br />就长<span class="hl">这样</span></h2>
+      <p class="lead">目录按平台 / 账号 / 来源分好，媒体跟着笔记走，路径都能自己改。</p>
+
+      <div class="cols">
+        <div>
+          <div class="cap">目录结构</div>
+          <div class="code">内容同步/
+├─ 小红书/
+│  └─ 小南/
+│     ├─ 收藏/
+│     │  └─ 标题 - 65f3a9.md
+│     └─ 媒体/65f3a9/
+│        └─ image-1.webp
+└─ B站/
+   └─ 小南/收藏夹名/
+      └─ 标题 - BV1xx.md</div>
+        </div>
+        <div>
+          <div class="cap">笔记头部（frontmatter）</div>
+          <div class="code"><span class="c">---</span>
+<span class="k">sourcePlatform</span>: <span class="s">"xhs"</span>
+<span class="k">sourceType</span>: <span class="s">"bookmark"</span>
+<span class="k">title</span>: <span class="s">"一个人如何搭知识库"</span>
+<span class="k">author</span>: <span class="s">"某某"</span>
+<span class="k">tags</span>: [<span class="s">"xhs"</span>, <span class="s">"bookmark"</span>]
+<span class="k">liked</span>: <span class="n">12000</span>
+<span class="k">publishedAt</span>: <span class="s">"2026-11-28T…"</span>
+<span class="k">syncedAt</span>: <span class="s">"2026-12-13T…"</span>
+<span class="c">---</span></div>
+        </div>
+      </div>
+
+      <div class="facts">
+        <span class="chip">图片存本地</span>
+        <span class="chip">断网也能看</span>
+        <span class="chip">原文链接保留</span>
+        <span class="chip">点赞收藏数已转成数字</span>
+      </div>
+
+      <p class="body-note">
+        正文 = <b>标题 + 封面 + 原帖描述 + 全部配图 + 话题标签</b>，评论和 B 站字幕收进折叠块，需要时再展开。
+      </p>
+
+      <div class="foot">
+        <div><b>Windows / macOS 通用</b>，桌面端插件</div>
+        <div>06</div>
+      </div>
+    </div>
+  </body>
+</html>

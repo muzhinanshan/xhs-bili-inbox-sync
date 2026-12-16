@@ -1,0 +1,9 @@
+{
+  "id": "xhs-bili-inbox-sync",
+  "name": "小红书 · B站 同步助手",
+  "version": "0.5.0",
+  "minAppVersion": "1.4.0",
+  "description": "把小红书（收藏 / 点赞 / 我的发布）和哔哩哔哩（收藏夹 / 稍后再看）同步为本地 Obsidian 笔记，含图片、封面、字幕与评论。",
+  "author": "小南",
+  "isDesktopOnly": true
+}

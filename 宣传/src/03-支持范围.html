@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>03 支持范围</title>
+    <link rel="stylesheet" href="base.css" />
+    <style>
+      .cols {
+        display: flex;
+        gap: 26px;
+        margin-top: 44px;
+      }
+      .col {
+        flex: 1;
+        background: #fffdf8;
+        border: 3px solid var(--ink);
+        border-radius: 26px;
+        padding: 34px 32px;
+        box-shadow: 9px 9px 0 rgba(23, 19, 15, 0.13);
+      }
+      .col .cap {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 27px;
+        font-weight: 800;
+        padding: 8px 20px;
+        border-radius: 999px;
+        color: #fff;
+      }
+      .col.x .cap {
+        background: var(--red);
+      }
+      .col.b .cap {
+        background: var(--blue);
+      }
+      .col ul {
+        list-style: none;
+        margin: 26px 0 0;
+        padding: 0;
+      }
+      .col li {
+        font-size: 36px;
+        font-weight: 800;
+        line-height: 1.4;
+        padding: 14px 0;
+        border-bottom: 2px dashed #e6dcc9;
+      }
+      .col li:last-child {
+        border-bottom: none;
+      }
+      .col li small {
+        display: block;
+        font-size: 25px;
+        font-weight: 500;
+        color: var(--muted);
+        margin-top: 6px;
+        line-height: 1.45;
+      }
+      .extra {
+        margin-top: 40px;
+      }
+      .extra .label {
+        font-size: 27px;
+        font-weight: 800;
+        color: var(--muted);
+        margin-bottom: 18px;
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="top">
+        <div class="kicker">它做什么</div>
+        <div class="page">03 / 08</div>
+      </div>
+
+      <h2>一次同步<br />搬回<span class="hl">四类</span>内容</h2>
+      <p class="lead">按目录自动分好，账号名单独一层，不用自己整理。</p>
+
+      <div class="cols">
+        <div class="col x">
+          <span class="cap">小红书</span>
+          <ul>
+            <li>收藏<small>同步收藏过的笔记</small></li>
+            <li>点赞<small>数量大，可按需再开</small></li>
+            <li>我的发布<small>自己的作品也留档</small></li>
+          </ul>
+        </div>
+        <div class="col b">
+          <span class="cap">B 站</span>
+          <ul>
+            <li>收藏夹<small>可按收藏夹 ID 只挑几个</small></li>
+            <li>稍后再看<small>待看清单不再积压</small></li>
+            <li>CC 字幕<small>能抓到就写进笔记，抓不到跳过</small></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="extra">
+        <div class="label">顺手一起存下来</div>
+        <div class="chips">
+          <span class="chip">图片本地化</span>
+          <span class="chip">视频封面</span>
+          <span class="chip">评论前 N 条</span>
+          <span class="chip">视频文件（可选）</span>
+        </div>
+      </div>
+
+      <div class="foot">
+        <div><b>每条都是 Markdown</b>，不是截图书签</div>
+        <div>03</div>
+      </div>
+    </div>
+  </body>
+</html>

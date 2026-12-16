@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>08 收尾</title>
+    <link rel="stylesheet" href="base.css" />
+    <style>
+      .rows {
+        margin-top: 42px;
+        display: flex;
+        flex-direction: column;
+        gap: 26px;
+      }
+      .r {
+        display: flex;
+        gap: 22px;
+        align-items: flex-start;
+      }
+      .r .k {
+        flex: 0 0 118px;
+        font-size: 27px;
+        font-weight: 800;
+        color: #fff;
+        background: var(--ink);
+        border-radius: 10px;
+        padding: 9px 0;
+        text-align: center;
+      }
+      .r .k.g {
+        background: var(--green);
+      }
+      .r .k.o {
+        background: var(--orange);
+      }
+      .r .t {
+        font-size: 32px;
+        font-weight: 700;
+        line-height: 1.5;
+      }
+      .r .t small {
+        display: block;
+        font-size: 26px;
+        font-weight: 500;
+        color: var(--muted);
+        margin-top: 6px;
+        line-height: 1.5;
+      }
+      .privacy {
+        margin-top: 38px;
+        background: #fffdf8;
+        border: 3px dashed #c9bba4;
+        border-radius: 22px;
+        padding: 26px 30px;
+        font-size: 27px;
+        line-height: 1.6;
+        color: #4c4438;
+      }
+      .privacy b {
+        color: var(--red);
+      }
+      .cta {
+        margin-top: 24px;
+        background: var(--ink);
+        color: var(--paper);
+        border-radius: 26px;
+        padding: 27px 38px;
+        box-shadow: 10px 10px 0 rgba(255, 36, 66, 0.28);
+      }
+      .cta .name {
+        font-size: 44px;
+        font-weight: 900;
+        letter-spacing: -1px;
+      }
+      .cta .price {
+        margin-top: 16px;
+        font-size: 34px;
+        font-weight: 800;
+        color: #ffb37a;
+      }
+      .cta .price s {
+        font-size: 24px;
+        color: #8f8069;
+        font-weight: 500;
+        margin-left: 12px;
+      }
+      .cta .meta {
+        margin-top: 12px;
+        font-size: 24px;
+        color: #cbbda6;
+        line-height: 1.7;
+      }
+      .cta .meta em {
+        font-style: normal;
+        color: #ffb37a;
+        font-weight: 800;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="top">
+        <div class="kicker">节奏与边界</div>
+        <div class="page">08 / 08</div>
+      </div>
+
+      <h2>慢一点<br />才不会被<span class="hl">风控</span></h2>
+      <p class="lead">平台对高频请求很敏感，所以默认就是「慢慢来」。</p>
+
+      <div class="rows">
+        <div class="r">
+          <div class="k">随机间隔</div>
+          <div class="t">
+            每次请求都随机等一会儿
+            <small>默认小红书 2–4 秒、B 站 0.6–1.2 秒，嫌慢可以自己调。</small>
+          </div>
+        </div>
+        <div class="r">
+          <div class="k g">分批冷却</div>
+          <div class="t">
+            跑一批，歇一会儿
+            <small>每处理 N 条进入一次长等待，批量大小和冷却时长都能改。</small>
+          </div>
+        </div>
+        <div class="r">
+          <div class="k o">出错明说</div>
+          <div class="t">
+            触发验证码会直接告诉你
+            <small>限流、登录失效都有明确提示和运行日志，不会静默卡住。</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="privacy">
+        笔记、图片、视频全部落在<b>你自己的知识库</b>里；Cookie 只存在本机插件数据，不经过任何第三方服务器。
+      </div>
+
+      <div class="cta">
+        <div class="name">小红书 · B站 同步助手</div>
+        <div class="price">¥9.9 永久买断 <s>后续恢复价 ¥29</s></div>
+        <div class="meta">
+          先免费试用 30 条 · 满意再解锁<br />
+          获取方式见<em>置顶评论 / 商品卡片</em> · v0.5.0 · Obsidian 1.4+
+        </div>
+      </div>
+
+      <div class="foot">
+        <div><b>小南</b> · 自己做自己用的插件</div>
+        <div>08</div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>01 封面</title>
+    <link rel="stylesheet" href="base.css" />
+    <style>
+      .cover-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 42px;
+      }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 16px;
+        font-size: 25px;
+        font-weight: 800;
+        letter-spacing: 0.1em;
+        color: var(--muted);
+      }
+      .brand i {
+        width: 26px;
+        height: 26px;
+        border-radius: 8px;
+        background: var(--red);
+        display: inline-block;
+      }
+      .cover-title {
+        margin: 0;
+        font-size: 118px;
+        line-height: 1.04;
+        font-weight: 900;
+        letter-spacing: -5px;
+      }
+      .cover-sub {
+        margin: 22px 0 0;
+        font-size: 38px;
+        line-height: 1.55;
+        color: #4c4438;
+        font-weight: 700;
+      }
+      .cover-sub span {
+        color: var(--red);
+      }
+      .chips {
+        display: flex;
+        gap: 14px;
+        margin: 28px 0 0;
+      }
+      .chips .chip {
+        font-size: 27px;
+        padding: 12px 22px;
+      }
+      .trial {
+        margin-top: 16px;
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 24px;
+        border-radius: 999px;
+        background: var(--red);
+        color: #fff;
+        font-size: 29px;
+        font-weight: 800;
+        box-shadow: 6px 6px 0 rgba(255, 36, 66, 0.22);
+      }
+      .sheet {
+        margin-top: 18px;
+        padding: 22px 32px;
+      }
+      .sheet .fname {
+        font-family: "Cascadia Mono", Consolas, monospace;
+        font-size: 23px;
+        color: #9a8b76;
+      }
+      .sheet .fm {
+        font-family: "Cascadia Mono", Consolas, monospace;
+        font-size: 25px;
+        line-height: 1.5;
+        color: #4a4237;
+        white-space: pre;
+        margin-top: 6px;
+      }
+      .sheet .divider {
+        margin: 20px 0 18px;
+        border-top: 3px dashed #e0d3bd;
+      }
+      .sheet .note-title {
+        font-size: 36px;
+        font-weight: 900;
+        letter-spacing: -0.5px;
+      }
+      .sheet .note-line {
+        margin-top: 10px;
+        font-size: 26px;
+        color: #8b7d69;
+      }
+      .cover-foot {
+        margin-top: auto;
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        padding-top: 34px;
+        border-top: 3px solid var(--line);
+      }
+      .cover-foot .who {
+        font-size: 30px;
+        font-weight: 800;
+      }
+      .cover-foot .meta {
+        font-size: 25px;
+        color: #9a8b76;
+        text-align: right;
+        line-height: 1.7;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="cover-top">
+        <div class="brand"><i></i>OBSIDIAN 插件 · 桌面端</div>
+        <div class="page">01 / 08</div>
+      </div>
+
+      <h1 class="cover-title">收藏别再<br /><span class="hl">吃灰了</span></h1>
+
+      <p class="cover-sub">
+        把小红书 &amp; B 站的收藏<br />
+        自动搬进 Obsidian，<span>变成能搜、能筛的笔记</span>
+      </p>
+
+      <div class="chips">
+        <span class="chip">扫码登录</span>
+        <span class="chip">断点续传</span>
+        <span class="chip">增量同步</span>
+      </div>
+
+      <div><span class="trial">✓ 30 条免费试用 · 满意再买</span></div>
+
+      <div class="sheet">
+        <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+        <div class="fname">内容同步/小红书/收藏/一个人如何搭知识库 - 65f3a9.md</div>
+        <div class="fm">---
+sourcePlatform: "xhs"
+sourceType: "bookmark"
+author: "某某"
+tags: ["xhs", "bookmark", "知识管理"]
+liked: 12000
+---</div>
+        <div class="divider"></div>
+        <div class="note-title">一个人如何搭知识库</div>
+        <div class="note-line">图片已存本地 · 正文保留原文链接 · 可被 Dataview 检索</div>
+      </div>
+
+      <div class="cover-foot">
+        <div class="who">小南 · 自制插件</div>
+        <div class="meta">小红书 · B站 同步助手 v0.5.0<br />Obsidian 1.4+ / Windows · macOS</div>
+      </div>
+    </div>
+  </body>
+</html>

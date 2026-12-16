@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>07 可检索</title>
+    <link rel="stylesheet" href="base.css" />
+    <style>
+      h2 {
+        font-size: 76px;
+      }
+      .lead {
+        margin-top: 24px;
+      }
+      .points {
+        margin-top: 28px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      .pt {
+        display: flex;
+        gap: 20px;
+        align-items: flex-start;
+      }
+      .pt .dot {
+        flex: 0 0 auto;
+        width: 16px;
+        height: 16px;
+        border-radius: 4px;
+        background: var(--red);
+        margin-top: 14px;
+      }
+      .pt .t {
+        font-size: 32px;
+        font-weight: 800;
+        line-height: 1.35;
+      }
+      .pt .d {
+        font-size: 25px;
+        color: var(--muted);
+        line-height: 1.5;
+        margin-top: 5px;
+      }
+      .code {
+        margin-top: 22px;
+        font-size: 24px;
+        line-height: 1.55;
+      }
+      .tail {
+        margin-top: 18px;
+        font-size: 25px;
+        color: var(--muted);
+        line-height: 1.55;
+      }
+      .tail b {
+        color: var(--ink);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="top">
+        <div class="kicker">为什么搬进 Obsidian</div>
+        <div class="page">07 / 08</div>
+      </div>
+
+      <h2>收藏终于<br />能当<span class="hl">资料用</span></h2>
+      <p class="lead">frontmatter 把收藏变成一行能筛、能排序的数据。</p>
+
+      <div class="points">
+        <div class="pt">
+          <div class="dot"></div>
+          <div>
+            <div class="t">按来源、作者、标签筛</div>
+            <div class="d">只看某位博主、某个话题、某一类内容，不用在一堆 App 里翻。</div>
+          </div>
+        </div>
+        <div class="pt">
+          <div class="dot"></div>
+          <div>
+            <div class="t">按热度排序</div>
+            <div class="d">liked、collected、play 都是纯数字，不用处理「1.2 万」。</div>
+          </div>
+        </div>
+        <div class="pt">
+          <div class="dot"></div>
+          <div>
+            <div class="t">B 站字段更全</div>
+            <div class="d">folder、duration、play、coin 都写进头部，方便按主题翻。</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="code"><span class="c">```dataview</span>
+TABLE author, liked, publishedAt
+FROM "内容同步/小红书"
+WHERE sourceType = <span class="s">"bookmark"</span> AND liked &gt; <span class="n">1000</span>
+SORT publishedAt DESC
+<span class="c">```</span></div>
+
+      <p class="tail">
+        不想写代码也行：Obsidian 自带的<b>属性面板</b>、<b>Bases</b> 里点几下就能筛。收藏一旦能被查询，才算真的存下来了。
+      </p>
+
+      <div class="foot">
+        <div><b>数据是你的</b>：纯 Markdown + 本地文件</div>
+        <div>07</div>
+      </div>
+    </div>
+  </body>
+</html>

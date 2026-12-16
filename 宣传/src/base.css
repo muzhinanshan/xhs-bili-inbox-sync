@@ -1,0 +1,305 @@
+/* 小红书图文卡片基座：1080 × 1440，3:4 竖版。改完用 渲染.mjs 重新截图。 */
+:root {
+  --paper: #f8f3e9;
+  --ink: #17130f;
+  --muted: #6e6355;
+  --line: #e4dac8;
+  --red: #ff2442;
+  --orange: #ff7a33;
+  --blue: #00a1d6;
+  --violet: #6c5ce7;
+  --green: #1f9d6b;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 1080px;
+  height: 1440px;
+  overflow: hidden;
+}
+
+body {
+  font-family: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.card {
+  position: relative;
+  width: 1080px;
+  height: 1440px;
+  padding: 82px 78px 66px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* 纸张底纹：细点阵 + 顶部渐隐光 */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(#dbcfb9 1.6px, transparent 1.6px);
+  background-size: 34px 34px;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(120% 70% at 50% -10%, rgba(255, 36, 66, 0.09), transparent 60%);
+  pointer-events: none;
+}
+
+.card > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- 页眉 ---------- */
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 64px;
+}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--muted);
+}
+
+.kicker::before {
+  content: "";
+  width: 46px;
+  height: 7px;
+  border-radius: 4px;
+  background: var(--red);
+}
+
+.page {
+  font-family: "Cascadia Mono", Consolas, monospace;
+  font-size: 23px;
+  letter-spacing: 0.12em;
+  color: #b0a08a;
+}
+
+/* ---------- 标题 ---------- */
+h1,
+h2 {
+  margin: 0;
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+h1 {
+  font-size: 108px;
+  line-height: 1.08;
+}
+
+h2 {
+  font-size: 82px;
+  line-height: 1.16;
+}
+
+.lead {
+  margin: 34px 0 0;
+  font-size: 35px;
+  line-height: 1.6;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.hl {
+  color: var(--red);
+}
+
+.mark {
+  background: linear-gradient(transparent 62%, rgba(255, 122, 51, 0.38) 62%);
+}
+
+/* ---------- 通用块 ---------- */
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.box {
+  background: #fffdf8;
+  border: 3px solid var(--ink);
+  border-radius: 26px;
+  padding: 34px 36px;
+  box-shadow: 9px 9px 0 rgba(23, 19, 15, 0.14);
+}
+
+.row {
+  display: flex;
+  gap: 26px;
+}
+
+.num {
+  flex: 0 0 auto;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: "Cascadia Mono", Consolas, monospace;
+  font-size: 30px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.item {
+  display: flex;
+  gap: 26px;
+  align-items: flex-start;
+}
+
+.item-t {
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 10px;
+}
+
+.item-d {
+  font-size: 30px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 26px;
+  border-radius: 999px;
+  border: 3px solid var(--ink);
+  background: #fffdf8;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.chip.red {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff;
+}
+
+.chip.blue {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}
+
+.chip.soft {
+  background: transparent;
+  border-style: dashed;
+  border-color: #c9bba4;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+/* ---------- 代码 ---------- */
+.code {
+  background: #1b1714;
+  color: #f3ecdc;
+  border-radius: 22px;
+  padding: 30px 34px;
+  font-family: "Cascadia Mono", Consolas, "Microsoft YaHei", monospace;
+  font-size: 27px;
+  line-height: 1.62;
+  white-space: pre;
+  box-shadow: 9px 9px 0 rgba(23, 19, 15, 0.16);
+}
+
+.code .k {
+  color: #ffb37a;
+}
+
+.code .s {
+  color: #9ee6b8;
+}
+
+.code .c {
+  color: #8a7c69;
+}
+
+.code .n {
+  color: #8fd3ff;
+}
+
+/* ---------- 页脚 ---------- */
+.foot {
+  margin-top: auto;
+  padding-top: 30px;
+  border-top: 3px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 26px;
+  color: #9a8b76;
+  letter-spacing: 0.04em;
+}
+
+.foot b {
+  color: var(--ink);
+  font-weight: 800;
+}
+
+/* ---------- 封面专用 ---------- */
+.cover-title {
+  font-size: 122px;
+  line-height: 1.04;
+  letter-spacing: -4px;
+}
+
+.sheet {
+  position: relative;
+  background: #fffdf8;
+  border: 3px solid var(--ink);
+  border-radius: 24px;
+  padding: 30px 32px;
+  box-shadow: 12px 12px 0 rgba(23, 19, 15, 0.16);
+  transform: rotate(-1.2deg);
+}
+
+.sheet .bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.sheet .dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ded1ba;
+}
+
+.tape {
+  position: absolute;
+  width: 190px;
+  height: 54px;
+  background: rgba(255, 122, 51, 0.32);
+  border: 2px solid rgba(255, 122, 51, 0.5);
+  transform: rotate(-4deg);
+}
